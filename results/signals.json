@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T21:35:33.948472+00:00",
+  "generated_at_utc": "2026-12-17T18:17:08.377084+00:00",
   "params": {
     "lookback_resistance": 250,
     "use_volume_filter": false,
@@ -8,25 +8,13 @@
   },
   "signals": [
     {
-      "ticker": "AWK",
-      "sector": "Utilities",
-      "signal": "SELL",
-      "date": "2026-12-16T00:00:00.000",
-      "close": 152.97,
-      "resistance": 160.49,
-      "sma_exit": 153.87,
-      "stop_level": 134.23,
-      "stop_loss_pct": 5.72,
-      "return_pct": 7.44
-    },
-    {
       "ticker": "BIIB",
       "sector": "Health Care",
       "signal": "HOLD",
-      "date": "2026-12-16T00:00:00.000",
-      "close": 298.86,
+      "date": "2026-12-17T00:00:00.000",
+      "close": 298.58,
       "resistance": 310.84,
-      "sma_exit": 278.98,
+      "sma_exit": 281.34,
       "stop_level": 271.0,
       "stop_loss_pct": 12.08,
       "return_pct": null
@@ -35,10 +23,10 @@
       "ticker": "REGN",
       "sector": "Health Care",
       "signal": "HOLD",
-      "date": "2026-12-16T00:00:00.000",
-      "close": 1022.52,
+      "date": "2026-12-17T00:00:00.000",
+      "close": 1029.85,
       "resistance": 1068.0,
-      "sma_exit": 997.46,
+      "sma_exit": 1001.72,
       "stop_level": 838.23,
       "stop_loss_pct": 9.57,
       "return_pct": null
@@ -47,25 +35,13 @@
       "ticker": "VRSN",
       "sector": "Information Technology",
       "signal": "HOLD",
-      "date": "2026-12-16T00:00:00.000",
-      "close": 327.73,
+      "date": "2026-12-17T00:00:00.000",
+      "close": 323.73,
       "resistance": 343.88,
-      "sma_exit": 322.62,
+      "sma_exit": 323.45,
       "stop_level": 319.95,
       "stop_loss_pct": 2.42,
       "return_pct": null
-    },
-    {
-      "ticker": "DIS",
-      "sector": "Communication Services",
-      "signal": "SELL",
-      "date": "2026-12-16T00:00:00.000",
-      "close": 126.24,
-      "resistance": 134.39,
-      "sma_exit": 127.93,
-      "stop_level": 120.97,
-      "stop_loss_pct": 3.69,
-      "return_pct": 0.51
     }
   ]
 }
