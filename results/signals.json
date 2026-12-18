@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T18:02:13.671045+00:00",
+  "generated_at_utc": "2026-12-18T21:52:37.695964+00:00",
   "params": {
     "lookback_resistance": 250,
     "use_volume_filter": false,
@@ -12,9 +12,9 @@
       "sector": "Information Technology",
       "signal": "HOLD",
       "date": "2026-12-18T00:00:00.000",
-      "close": 225.85,
+      "close": 226.2,
       "resistance": 219.97,
-      "sma_exit": 190.7,
+      "sma_exit": 190.71,
       "stop_level": 208.63,
       "stop_loss_pct": 5.03,
       "return_pct": null
@@ -24,9 +24,9 @@
       "sector": "Health Care",
       "signal": "HOLD",
       "date": "2026-12-18T00:00:00.000",
-      "close": 299.93,
+      "close": 298.74,
       "resistance": 310.84,
-      "sma_exit": 283.87,
+      "sma_exit": 283.81,
       "stop_level": 271.0,
       "stop_loss_pct": 12.08,
       "return_pct": null
@@ -36,23 +36,11 @@
       "sector": "Information Technology",
       "signal": "BUY",
       "date": "2026-12-18T00:00:00.000",
-      "close": 130.71,
+      "close": 130.97,
       "resistance": 129.38,
-      "sma_exit": 109.39,
+      "sma_exit": 109.41,
       "stop_level": 125.68,
-      "stop_loss_pct": 3.85,
-      "return_pct": null
-    },
-    {
-      "ticker": "DRI",
-      "sector": "Consumer Discretionary",
-      "signal": "BUY",
-      "date": "2026-12-18T00:00:00.000",
-      "close": 247.21,
-      "resistance": 246.83,
-      "sma_exit": 237.27,
-      "stop_level": 240.3,
-      "stop_loss_pct": 2.8,
+      "stop_loss_pct": 4.04,
       "return_pct": null
     },
     {
@@ -60,11 +48,11 @@
       "sector": "Information Technology",
       "signal": "BUY",
       "date": "2026-12-18T00:00:00.000",
-      "close": 488.0,
+      "close": 487.45,
       "resistance": 481.24,
-      "sma_exit": 422.37,
+      "sma_exit": 422.34,
       "stop_level": 479.68,
-      "stop_loss_pct": 1.7,
+      "stop_loss_pct": 1.59,
       "return_pct": null
     },
     {
@@ -72,9 +60,9 @@
       "sector": "Health Care",
       "signal": "HOLD",
       "date": "2026-12-18T00:00:00.000",
-      "close": 1030.31,
+      "close": 1029.9,
       "resistance": 1068.0,
-      "sma_exit": 1006.81,
+      "sma_exit": 1006.79,
       "stop_level": 838.23,
       "stop_loss_pct": 9.57,
       "return_pct": null
@@ -84,9 +72,9 @@
       "sector": "Information Technology",
       "signal": "HOLD",
       "date": "2026-12-18T00:00:00.000",
-      "close": 331.84,
+      "close": 330.67,
       "resistance": 343.88,
-      "sma_exit": 324.73,
+      "sma_exit": 324.67,
       "stop_level": 319.95,
       "stop_loss_pct": 2.42,
       "return_pct": null
