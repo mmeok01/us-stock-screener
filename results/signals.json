@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T19:53:06.391954+00:00",
+  "generated_at_utc": "2026-12-23T00:15:23.832961+00:00",
   "params": {
     "lookback_resistance": 250,
     "use_volume_filter": false,
@@ -12,9 +12,9 @@
       "sector": "Information Technology",
       "signal": "HOLD",
       "date": "2026-12-22T00:00:00.000",
-      "close": 225.65,
+      "close": 226.3,
       "resistance": 231.83,
-      "sma_exit": 196.23,
+      "sma_exit": 196.27,
       "stop_level": 208.63,
       "stop_loss_pct": 5.03,
       "return_pct": null
@@ -24,9 +24,9 @@
       "sector": "Health Care",
       "signal": "HOLD",
       "date": "2026-12-22T00:00:00.000",
-      "close": 298.42,
+      "close": 298.19,
       "resistance": 310.84,
-      "sma_exit": 288.29,
+      "sma_exit": 288.28,
       "stop_level": 271.0,
       "stop_loss_pct": 12.08,
       "return_pct": null
@@ -36,9 +36,9 @@
       "sector": "Information Technology",
       "signal": "HOLD",
       "date": "2026-12-22T00:00:00.000",
-      "close": 129.56,
+      "close": 130.62,
       "resistance": 132.36,
-      "sma_exit": 113.09,
+      "sma_exit": 113.14,
       "stop_level": 125.68,
       "stop_loss_pct": 4.04,
       "return_pct": null
@@ -48,11 +48,23 @@
       "sector": "Health Care",
       "signal": "HOLD",
       "date": "2026-12-22T00:00:00.000",
-      "close": 1035.78,
+      "close": 1032.19,
       "resistance": 1068.0,
-      "sma_exit": 1016.92,
+      "sma_exit": 1016.74,
       "stop_level": 838.23,
       "stop_loss_pct": 9.57,
+      "return_pct": null
+    },
+    {
+      "ticker": "TKO",
+      "sector": "Communication Services",
+      "signal": "BUY",
+      "date": "2026-12-22T00:00:00.000",
+      "close": 224.13,
+      "resistance": 223.75,
+      "sma_exit": 208.36,
+      "stop_level": 220.97,
+      "stop_loss_pct": 1.41,
       "return_pct": null
     },
     {
@@ -60,11 +72,23 @@
       "sector": "Information Technology",
       "signal": "HOLD",
       "date": "2026-12-22T00:00:00.000",
-      "close": 336.63,
+      "close": 337.92,
       "resistance": 343.88,
-      "sma_exit": 327.09,
+      "sma_exit": 327.16,
       "stop_level": 319.95,
       "stop_loss_pct": 2.42,
+      "return_pct": null
+    },
+    {
+      "ticker": "WELL",
+      "sector": "Real Estate",
+      "signal": "BUY",
+      "date": "2026-12-22T00:00:00.000",
+      "close": 258.65,
+      "resistance": 258.29,
+      "sma_exit": 251.12,
+      "stop_level": 256.0,
+      "stop_loss_pct": 1.02,
       "return_pct": null
     }
   ]
