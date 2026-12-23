@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T19:31:29.731608+00:00",
+  "generated_at_utc": "2026-12-23T23:50:52.123027+00:00",
   "params": {
     "lookback_resistance": 250,
     "use_volume_filter": false,
@@ -12,9 +12,9 @@
       "sector": "Information Technology",
       "signal": "HOLD",
       "date": "2026-12-23T00:00:00.000",
-      "close": 230.51,
+      "close": 231.83,
       "resistance": 231.83,
-      "sma_exit": 196.48,
+      "sma_exit": 196.54,
       "stop_level": 208.63,
       "stop_loss_pct": 5.03,
       "return_pct": null
@@ -24,9 +24,9 @@
       "sector": "Health Care",
       "signal": "HOLD",
       "date": "2026-12-23T00:00:00.000",
-      "close": 301.16,
+      "close": 300.63,
       "resistance": 310.84,
-      "sma_exit": 288.43,
+      "sma_exit": 288.4,
       "stop_level": 271.0,
       "stop_loss_pct": 12.08,
       "return_pct": null
@@ -36,9 +36,9 @@
       "sector": "Information Technology",
       "signal": "HOLD",
       "date": "2026-12-23T00:00:00.000",
-      "close": 131.46,
+      "close": 131.09,
       "resistance": 132.36,
-      "sma_exit": 113.18,
+      "sma_exit": 113.16,
       "stop_level": 125.68,
       "stop_loss_pct": 4.04,
       "return_pct": null
@@ -48,11 +48,11 @@
       "sector": "Information Technology",
       "signal": "BUY",
       "date": "2026-12-23T00:00:00.000",
-      "close": 198.0,
+      "close": 199.41,
       "resistance": 197.13,
-      "sma_exit": 166.87,
+      "sma_exit": 166.94,
       "stop_level": 195.44,
-      "stop_loss_pct": 1.29,
+      "stop_loss_pct": 1.99,
       "return_pct": null
     },
     {
@@ -60,9 +60,9 @@
       "sector": "Health Care",
       "signal": "HOLD",
       "date": "2026-12-23T00:00:00.000",
-      "close": 1042.83,
+      "close": 1043.34,
       "resistance": 1068.0,
-      "sma_exit": 1017.28,
+      "sma_exit": 1017.3,
       "stop_level": 838.23,
       "stop_loss_pct": 9.57,
       "return_pct": null
@@ -72,11 +72,11 @@
       "sector": "Communication Services",
       "signal": "BUY",
       "date": "2026-12-23T00:00:00.000",
-      "close": 224.56,
+      "close": 223.87,
       "resistance": 223.75,
-      "sma_exit": 208.38,
-      "stop_level": 223.96,
-      "stop_loss_pct": 0.26,
+      "sma_exit": 208.35,
+      "stop_level": 223.45,
+      "stop_loss_pct": 0.19,
       "return_pct": null
     },
     {
@@ -84,9 +84,9 @@
       "sector": "Information Technology",
       "signal": "HOLD",
       "date": "2026-12-23T00:00:00.000",
-      "close": 338.26,
+      "close": 338.05,
       "resistance": 343.88,
-      "sma_exit": 327.17,
+      "sma_exit": 327.16,
       "stop_level": 319.95,
       "stop_loss_pct": 2.42,
       "return_pct": null
@@ -96,11 +96,11 @@
       "sector": "Communication Services",
       "signal": "BUY",
       "date": "2026-12-23T00:00:00.000",
-      "close": 134.76,
+      "close": 134.94,
       "resistance": 133.35,
-      "sma_exit": 129.18,
+      "sma_exit": 129.19,
       "stop_level": 133.0,
-      "stop_loss_pct": 1.31,
+      "stop_loss_pct": 1.44,
       "return_pct": null
     },
     {
@@ -108,11 +108,11 @@
       "sector": "Real Estate",
       "signal": "BUY",
       "date": "2026-12-23T00:00:00.000",
-      "close": 262.03,
+      "close": 262.81,
       "resistance": 258.29,
-      "sma_exit": 251.29,
+      "sma_exit": 251.32,
       "stop_level": 258.38,
-      "stop_loss_pct": 1.39,
+      "stop_loss_pct": 1.69,
       "return_pct": null
     }
   ]
