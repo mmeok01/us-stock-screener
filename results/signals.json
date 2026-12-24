@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T19:28:54.271782+00:00",
+  "generated_at_utc": "2026-12-24T23:42:52.901856+00:00",
   "params": {
     "lookback_resistance": 250,
     "use_volume_filter": false,
@@ -75,8 +75,8 @@
       "close": 685.49,
       "resistance": 682.16,
       "sma_exit": 664.0,
-      "stop_level": 675.03,
-      "stop_loss_pct": 1.53,
+      "stop_level": 675.68,
+      "stop_loss_pct": 1.43,
       "return_pct": null
     },
     {
